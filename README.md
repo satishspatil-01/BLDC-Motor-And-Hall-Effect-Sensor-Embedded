@@ -1,0 +1,1 @@
+# BLDC-Motor-And-Hall-Effect-Sensor-Embedded

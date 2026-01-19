@@ -1,3 +1,3 @@
 # BLDC-Motor-And-Hall-Effect-Sensor-Embedded
 
-https://youtube.com/shorts/-JUJ4ZsNklA?feature=share
+![video.alt](https://youtube.com/shorts/-JUJ4ZsNklA?feature=share)
